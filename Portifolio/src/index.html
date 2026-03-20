@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Guilherme Souza Malieni</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topo">
+        <h1>Guilherme Souza Malieni</h1>
+        <nav class="menu">
+            <a href="https://br.linkedin.com/in/gui-malieni?trk=people-guest_people_search-card" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://trello.com" target="_blank" rel="noopener noreferrer">Trello</a>
+            <a href="https://github.com/Malieni" target="_blank" rel="noopener noreferrer">Github</a>
+        </nav>
+        <button id="botao-tema" class="botao-tema" type="button">Modo escuro</button>
+    </header>
+
+    <main class="conteudo">
+        <section class="perfil">
+            <img
+                src="../images/Malieni.jpg"                
+                alt="Foto de Gulherme Souza Malieni: Eu sou pardo com olhos castanhos e cabelo castanho escuro cacheado, estou sorrindo e utilizando uma camiseta preta."
+                class="foto"
+                onerror="this.onerror=null;this.src='https://www.bing.com/th/id/OIP.Tc7O12inxs-L5rFmGPfuHQHaN_?w=160&h=211&c=8&rs=1&qlt=90&r=0&o=6&pid=3.1&rm=2'"   
+            >
+            <h2>Sobre mim</h2>
+            <p>
+                Olá, eu sou <b>Guilherme Souza Malieni</b>.<br> 
+                Atualmente, estou trabalhando como Desenvolvedor Full Stack na empresa Service Premium Recuperadora de Crédito LTDA.<a href="https://servicepremium.com.br" target="_blank" rel="noopener noreferrer"> (Service Premium)</a>.<br>
+                Sou formado em Tecnico em Informática pelo IFSP - Instituto Federal de São Paulo - Campus São Paulo - <a href="https://ifsp.edu.br" target="_blank" rel="noopener noreferrer"> (IFSP)</a>.<br> E atualmente, estou cursando Bacharelado em Ciência da Computação pelo FMU - Faculdade Metropolitana Unidas - <a href="https://fmu.br" target="_blank" rel="noopener noreferrer"> (FMU)</a>.
+            </p>
+            <h3 class="titulo-tabela">Tenho conhecimento em:</h3>
+            <table class="tabela-linguagens">
+                <thead>
+                    <tr>
+                        <th>Linguagem</th>
+                        <th>Bibliotecas</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>HTML</td><td>Bootstrap</td></tr>
+                    <tr><td>CSS</td><td>Tailwind CSS</td></tr>
+                    <tr><td>JavaScript</td><td>React</td></tr>
+                    <tr><td>Python</td><td>Django</td></tr>
+                    <tr><td>Java</td><td>Spring Boot</td></tr>
+                    <tr><td>C#</td><td>.NET</td></tr>
+                    <tr><td>SQL</td><td>MySQL / PostgreSQL</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>Endereço: Rua Carlos Gomes, 68 - Tucuruvi - São Paulo, SP</p>
+        <p>WhatsApp: (11) 98743-2193</p>
+        <p>&copy; Guilherme Souza Malieni</p>
+    </footer>
+
+    <script>
+        const botaoTema = document.getElementById("botao-tema");
+        const temaSalvo = localStorage.getItem("tema");
+
+        if (temaSalvo === "escuro") {
+            document.body.classList.add("dark");
+            botaoTema.textContent = "Modo claro";
+        }
+
+        botaoTema.addEventListener("click", () => {
+            document.body.classList.toggle("dark");
+            const modoEscuroAtivo = document.body.classList.contains("dark");
+            botaoTema.textContent = modoEscuroAtivo ? "Modo claro" : "Modo escuro";
+            localStorage.setItem("tema", modoEscuroAtivo ? "escuro" : "claro");
+        });
+    </script>
+</body>
+
+<!--
+    Tags HTML utilizadas neste arquivo e suas funções:
+
+    - <!DOCTYPE html>:  define o tipo do documento como HTML5.
+    - <html>:           elemento raiz da página.
+    - <head>:           agrupa metadados, título e links de recursos.
+    - <meta>:           configura codificação de caracteres e responsividade.
+    - <title>:          define o título exibido na aba do navegador.
+    - <link>:           conecta o arquivo de estilos CSS externo.
+    - <body>:           contém todo o conteúdo visível da página.
+    - <header>:         representa o cabeçalho principal.
+    - <h1>, <h2>, <h3>: títulos e subtítulos hierárquicos.
+    - <nav>:            área de navegação com links principais.
+    - <a>:              cria links para páginas externas.
+    - <button>:         botão para alternar entre tema claro e escuro.
+    - <main>:           conteúdo principal da página.
+    - <section>:        seção temática do conteúdo (perfil/sobre mim).
+    - <img>:            exibe a foto de perfil.
+    - <p>:              parágrafos de texto.
+    - <b>:              destaca texto em negrito.
+    - <br>:             quebra de linha dentro do texto.
+    - <table>:          tabela de conhecimentos.
+    - <thead>:          cabeçalho da tabela.
+    - <tbody>:          corpo da tabela.
+    - <tr>:             linha da tabela.
+    - <th>:             célula de cabeçalho da tabela.
+    - <td>:             célula de dados da tabela.
+    - <footer>:         rodapé com informações de contato.
+    - <script>:         código JavaScript para interatividade.
+-->
+ 
+</html>
